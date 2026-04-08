@@ -1,0 +1,14 @@
+C:\Users\DELL\RiderProjects\Bai1\bai3\bin\Debug\net10.0\bai3.exe
+C:\Users\DELL\RiderProjects\Bai1\bai3\bin\Debug\net10.0\bai3.deps.json
+C:\Users\DELL\RiderProjects\Bai1\bai3\bin\Debug\net10.0\bai3.runtimeconfig.json
+C:\Users\DELL\RiderProjects\Bai1\bai3\bin\Debug\net10.0\bai3.dll
+C:\Users\DELL\RiderProjects\Bai1\bai3\bin\Debug\net10.0\bai3.pdb
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\bai3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\bai3.AssemblyInfoInputs.cache
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\bai3.AssemblyInfo.cs
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\bai3.csproj.CoreCompileInputs.cache
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\bai3.dll
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\refint\bai3.dll
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\bai3.pdb
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\bai3.genruntimeconfig.cache
+C:\Users\DELL\RiderProjects\Bai1\bai3\obj\Debug\net10.0\ref\bai3.dll
